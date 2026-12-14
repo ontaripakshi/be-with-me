@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#D5E5EE">
+<title>Be with me</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button type="button" id="quick" class="quick">💗 I need you<small>One tap sends it</small></button></header>
+<main aria-live="polite">
+  <section class="screen" id="home">
+    <h1>How close do you want him now?</h1>
+    <p class="love">I love you. I'm here with you, and you're going to be alright.</p>
+    <div id="pathCards" class="cards"></div>
+    <p class="love">He gets a quiet note when you open this. No need to do anything.</p>
+  </section>
+  <section class="screen" id="options" hidden>
+    <h1 id="optionsTitle"></h1>
+    <p id="optionsLove" class="love"></p>
+    <div id="optionCards" class="cards"></div>
+    <button type="button" class="quiet" data-back>Back</button>
+  </section>
+  <section class="screen center" id="review" hidden>
+    <h1>How should he hear it?</h1>
+    <p class="love">I love you. Take a slow breath. I'm with you.</p>
+    <p id="preview" class="bubble"></p>
+    <button type="button" id="sendBtn" class="big">Send him a notification</button>
+    <a id="waReview" class="big whatsapp" target="_blank" rel="noopener">WhatsApp him myself</a>
+    <button type="button" class="quiet" data-back>Back</button>
+  </section>
+  <section class="screen center" id="sending" hidden>
+    <div class="heart" aria-hidden="true">💗</div>
+    <h1>Sending…</h1>
+    <p class="love">I love you. Stay with me.</p>
+  </section>
+  <section class="screen center" id="sent" hidden>
+    <div class="heart" aria-hidden="true">💗</div>
+    <h1 id="sentTitle"></h1>
+    <p class="love">I love you. I'm with you, and you're going to be okay.</p>
+    <p id="sentText" class="bubble"></p>
+    <button type="button" class="quiet" data-home>Start again</button>
+  </section>
+  <section class="screen center" id="error" hidden>
+    <h1>Not sent yet</h1>
+    <p class="love">I still love you and I'm here. You're going to be alright.</p>
+    <p id="errorText" class="bubble"></p>
+    <button type="button" id="retryBtn" class="big">Try again</button>
+    <a id="waError" class="big whatsapp" target="_blank" rel="noopener">WhatsApp him myself</a>
+    <button type="button" class="quiet" data-home>Start again</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
